@@ -54,33 +54,18 @@ npm run preview
 ```
 
 ## Upload ke GitHub
-1. Buat repository baru di GitHub.
-2. Ekstrak ZIP ini, lalu buka folder `katalog-neli-react` di VS Code.
-3. Buka terminal pada folder proyek.
-4. Jalankan:
+
+Repository project:
+https://github.com/nelinroh/Pengembangan-Aplikasi-WEB-7
+
+Project menggunakan Git untuk menyimpan riwayat perubahan dan GitHub sebagai tempat penyimpanan repository.
+
+Setiap kali ada perubahan pada project, jalankan:
 
 ```bash
-git init
 git add .
-git commit -m "Initial React product catalog"
-git branch -M main
-git remote add origin https://github.com/USERNAME/REPOSITORY.git
-git push -u origin main
-```
-
-Ganti URL remote dengan repository milik sendiri.
-
-Untuk memenuhi syarat minimal 5 commit, lakukan perubahan kecil yang benar-benar dikerjakan lalu commit terpisah, misalnya:
-```bash
-git add .
-git commit -m "Build reusable product card"
-git commit -am "Add search and category filter"
-git commit -am "Add favorite and cart interactions"
-git commit -am "Add product form and delete action"
-git commit -am "Polish responsive layout"
+git commit -m "Deskripsi perubahan"
 git push
-```
-Jangan hanya membuat commit tanpa perubahan; jalankan `git add` dan commit setiap kali selesai mengerjakan bagian tersebut.
 
 ## Publikasi online
 Pilihan mudah: **Vercel**
